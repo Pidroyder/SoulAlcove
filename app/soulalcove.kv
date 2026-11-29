@@ -32,10 +32,12 @@
 
 <MoodEntryItem>:
     orientation: 'horizontal'
+    size_hint_x: None
+    width: dp(104)
     size_hint_y: None
     height: dp(60)
-    spacing: dp(14)
-    padding: dp(16), dp(6)
+    spacing: dp(8)
+    padding: dp(10), dp(6)
     radius: [dp(16)]
     theme_bg_color: 'Custom'
     md_bg_color: app.theme_cls.surfaceContainerColor
@@ -48,9 +50,9 @@
         text_color: app.theme_cls.onSurfaceColor
         halign: 'center'
         valign: 'center'
-        font_size: '26sp'
+        font_size: '22sp'
         size_hint_x: None
-        width: dp(44)
+        width: dp(30)
     MDBoxLayout:
         orientation: 'vertical'
         size_hint_y: 1
@@ -229,24 +231,30 @@ MDBoxLayout:
                     id: history_scroll
                     size_hint_y: 1
 
-                    MDBoxLayout:
-                        orientation: 'vertical'
+                    MoodChart:
+                        id: mood_chart
+                        size_hint_x: 1
                         size_hint_y: None
-                        height: self.minimum_height
-                        spacing: dp(6)
+                        height: dp(348)
 
-                        MoodChart:
-                            id: mood_chart
-                            size_hint_x: 1
-                            size_hint_y: None
-                            height: dp(348)
+                MDScrollView:
+                    id: entries_scroll
+                    size_hint_y: None
+                    height: dp(72)
+                    do_scroll_x: True
+                    do_scroll_y: False
+                    bar_width: dp(4)
+                    scroll_type: ['bars', 'content']
 
-                        MDGridLayout:
-                            id: entries_list
-                            cols: 1
-                            size_hint_y: None
-                            height: self.minimum_height
-                            spacing: dp(6)
+                    MDGridLayout:
+                        id: entries_list
+                        cols: 7
+                        rows: 1
+                        size_hint_x: None
+                        width: self.minimum_width
+                        size_hint_y: None
+                        height: dp(60)
+                        spacing: dp(8)
 
         MDScreen:
             name: 'settings'

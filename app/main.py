@@ -341,15 +341,7 @@ class SoulAlcoveApp(MDApp):
         self.root.ids.english_segment.active = self.language == 'en'
         self.root.ids.dark_segment.active = self.theme_mode == 'dark'
         self.root.ids.light_segment.active = self.theme_mode == 'light'
-        Clock.schedule_once(self.raise_chart_canvas, 0.1)
         Clock.schedule_once(self.refresh_history_after_theme, 0.3)
-
-    def raise_chart_canvas(self, interval):
-        '''Поднимает canvas графика над списком записей.'''
-        chart = self.root.ids.mood_chart
-        parent = chart.parent
-        parent.canvas.remove(chart.canvas)
-        parent.canvas.add(chart.canvas)
 
     def get_database_path(self):
         '''Возвращает путь к файлу базы данных.'''
@@ -481,8 +473,9 @@ class SoulAlcoveApp(MDApp):
         Clock.schedule_once(self.reset_history_scroll, 0.1)
 
     def reset_history_scroll(self, interval):
-        '''Прокручивает историю к середине содержимого.'''
-        self.root.ids.history_scroll.scroll_y = 0.5
+        '''Показывает график и последние даты.'''
+        self.root.ids.history_scroll.scroll_y = 1
+        self.root.ids.entries_scroll.scroll_x = 1
 
     def select_mood(self, score):
         '''Сохраняет настроение одним касанием.'''
