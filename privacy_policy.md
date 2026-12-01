@@ -1,68 +1,68 @@
-# Политика конфиденциальности SoulAlcove
+# SoulAlcove Privacy Policy
 
-**Дата последнего обновления:** 1 декабря 2026 г.
+**Last updated:** December 1, 2026
 
-## 1. Общие положения
+## 1. General Provisions
 
-Настоящая Политика конфиденциальности описывает, как приложение **SoulAlcove** (далее — «Приложение») обрабатывает информацию пользователей. Разработчик Приложения (далее — «мы», «нас») уважает вашу конфиденциальность и стремится обеспечить её максимальную защиту.
+This Privacy Policy describes how the **SoulAlcove** application (hereinafter — the "App") handles user information. The App's developer (hereinafter — "we," "us") respects your privacy and strives to ensure its maximum protection.
 
-**Ключевой принцип:** SoulAlcove спроектировано как полностью локальное приложение. Мы не собираем, не передаём и не храним ваши личные данные на каких-либо серверах.
+**Key principle:** SoulAlcove is designed as a fully local application. We do not collect, transmit, or store your personal data on any servers.
 
-## 2. Какие данные обрабатывает Приложение
+## 2. What Data the App Processes
 
-Приложение позволяет вести дневник настроения и эмоциональных заметок. В связи с этим вы можете вносить следующую информацию:
+The App allows you to keep a mood diary and emotional notes. In this regard, you may enter the following information:
 
-- **Записи о настроении** — выбранный цвет/уровень настроения;
-- **Текстовые заметки** — короткие мысли, прикреплённые к записи;
-- **Историю записей** — даты и содержимое ваших записей.
+- **Mood entries** — the selected color/mood level;
+- **Text notes** — short thoughts attached to an entry;
+- **Entry history** — the dates and content of your entries.
 
-## 3. Как хранятся данные
+## 3. How Data Is Stored
 
-Все данные, которые вы вводите в Приложении, **хранятся исключительно локально на вашем устройстве** с использованием базы данных SQLite.
+All data you enter in the App is **stored exclusively locally on your device** using an SQLite database.
 
-- Данные **не передаются** на серверы разработчика или третьих лиц;
-- Данные **не синхронизируются** с облачными сервисами;
-- Данные **не покидают** ваше устройство, если вы сами не экспортируете или не скопируете их.
+- Data is **not transmitted** to the developer's or third parties' servers;
+- Data is **not synchronized** with cloud services;
+- Data **does not leave** your device unless you export or copy it yourself.
 
-## 4. Сбор аналитики и отслеживание
+## 4. Analytics and Tracking
 
-Приложение **не использует**:
+The App **does not use**:
 
-- рекламные или аналитические SDK;
-- трекеры поведения;
-- сбор идентификаторов устройства (Advertising ID и т.п.);
-- телеметрию или crash-репортинг, передающий данные вовне.
+- advertising or analytics SDKs;
+- behavior trackers;
+- collection of device identifiers (Advertising ID, etc.);
+- telemetry or crash reporting that transmits data externally.
 
-## 5. Разрешения
+## 5. Permissions
 
-Приложение не запрашивает разрешения, не связанные с его основной функцией. Работа Приложения не требует доступа к интернету для базового функционала. Приложение работает офлайн.
+The App does not request permissions unrelated to its core function. The App's operation does not require internet access for basic functionality. The App works offline.
 
-## 6. Передача данных третьим лицам
+## 6. Disclosure of Data to Third Parties
 
-Мы **не передаём** ваши данные третьим лицам, поскольку у нас нет к ним доступа — они хранятся только на вашем устройстве.
+We **do not disclose** your data to third parties, since we have no access to it — it is stored only on your device.
 
-## 7. Безопасность
+## 7. Security
 
-Поскольку данные хранятся локально, их сохранность зависит от безопасности вашего устройства. Мы рекомендуем использовать блокировку экрана и не передавать устройство третьим лицам без необходимости.
+Since data is stored locally, its safety depends on the security of your device. We recommend using screen lock and not handing your device to third parties without necessity.
 
-**Важно:** при удалении Приложения все связанные с ним данные, как правило, удаляются с устройства. Мы не можем восстановить их, так как не имеем к ним доступа.
+**Important:** when the App is deleted, all data associated with it is, as a rule, deleted from the device. We cannot restore it, as we have no access to it.
 
-## 8. Дети
+## 8. Children
 
-Приложение не предназначено для сбора данных о детях и не собирает персональную информацию вообще. Оно безопасно для использования в любом возрасте, поскольку не передаёт данные вовне.
+The App is not intended to collect data about children and does not collect personal information at all. It is safe for use at any age, since it does not transmit data externally.
 
-## 9. Изменения в Политике
+## 9. Changes to the Policy
 
-Мы можем обновлять настоящую Политику конфиденциальности. Актуальная версия всегда доступна в Приложении и/или в репозитории проекта: https://github.com/Pidroyder/SoulAlcove
+We may update this Privacy Policy. The current version is always available in the App and/or in the project repository: https://github.com/Pidroyder/SoulAlcove
 
-При существенных изменениях мы уведомим пользователей удобным способом (например, через обновление описания в магазине приложений).
+In case of material changes, we will notify users in a convenient manner (e.g., by updating the description in the app store).
 
-## 10. Контакты
+## 10. Contact
 
-По вопросам, связанным с конфиденциальностью, вы можете связаться с нами:
+For privacy-related questions, you can contact us:
 
-- через раздел **Issues** в репозитории: https://github.com/Pidroyder/SoulAlcove/issues
+- via the **Issues** section in the repository: https://github.com/Pidroyder/SoulAlcove/issues
 
 ---
 
-*SoulAlcove — приватный по дизайну. Ваши эмоции принадлежат только вам.*
+*SoulAlcove — private by design. Your emotions belong only to you.*
