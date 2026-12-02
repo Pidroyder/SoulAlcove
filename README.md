@@ -42,4 +42,4 @@ Found a bug or have an idea? Open an issue on GitHub. Early user feedback shapes
 
 ## License
 
-MIT [https://github.com/Pidroyder/SoulAlcove/blob/main/LICENSE]([https://github.com/Pidroyder/SoulAlcove/blob/main/LICENSE)
+MIT [https://github.com/Pidroyder/SoulAlcove/blob/main/LICENSE](https://github.com/Pidroyder/SoulAlcove/blob/main/LICENSE)
